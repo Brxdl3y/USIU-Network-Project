@@ -1,6 +1,6 @@
 🏛️ **USIU Campus Network — Enterprise Network Simulation**
 
-A full-scale, multi-layer enterprise campus network simulation built in Cisco Packet Tracer, modelled after a real private university environment (USIU-Africa, Nairobi). Designed to demonstrate production-grade network engineering across routing, switching, security, redundancy, and automation-readiness.
+A full-scale, multi-layer enterprise campus network simulation built in Cisco Packet Tracer, modelled after a real private university environment: **USIU-Africa, Nairobi**. Designed to demonstrate production-grade network engineering across routing, switching, security, redundancy, and automation-readiness.
 
 
 📌 **Project Overview**
@@ -55,7 +55,7 @@ To make the design more sophisticated:
 
 ➜**QoS policies** for prioritizing voice/video traffic.
 
-➜Cloud integration concepts (simulated ISP + external services).
+➜**Cloud integration** concepts (simulated ISP + external services).
 
 ➜**IPv6** readiness with dual‑stack addressing for future scalability.
 
