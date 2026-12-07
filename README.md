@@ -5,7 +5,8 @@ A full-scale, multi-layer enterprise campus network simulation built in Cisco Pa
 
 📌 **Project Overview**
 
-This project simulates the complete network infrastructure of a university campus - from edge connectivity to end-user access — using a strict three-tier hierarchical design model. Every design decision mirrors real-world enterprise deployments, covering Layer 2 hardening, Layer 3 dynamic routing, gateway redundancy, DHCP relay, and network security enforcement across 12 VLANs serving multiple academic and administrative departments.
+This project simulates the complete network infrastructure of a university campus - from edge connectivity to end-user access - using a strict three-tier hierarchical design model. 
+Every design decision mirrors real-world enterprise deployments, covering Layer 2 hardening, Layer 3 dynamic routing, gateway redundancy, DHCP relay, and network security enforcement across 12 VLANs serving multiple academic and administrative departments.
 
 The topology spans four routing domains, multiple distribution zones, dual-stack redundancy via HSRP, inter-VLAN routing via SVIs, and an ISP uplink with static routing — making it one of the most comprehensive student-grade network simulations achievable in Packet Tracer.
 
