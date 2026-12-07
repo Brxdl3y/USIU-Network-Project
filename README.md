@@ -107,7 +107,7 @@ This project was built to simulate real-world enterprise networking operations a
 
 12 VLANs were created to isolate departments and reduce broadcast domains.
 
-VLAN	Department
+**VLAN**	**Department**
 
 ➔10	Hostels
 
@@ -165,14 +165,15 @@ Features implemented:
 
 📌**Spanning Tree Protocol (STP)**
 
-Rapid-PVST was implemented for loop prevention and optimized convergence.
+Rapid-PVST was implemented to prevent loops and optimize convergence.
 
 Enhancements include:
 
-Root bridge tuning
-Priority adjustments
+▪Root bridge tuning
 
-PortFast
+▪Priority adjustments
+
+▪PortFast
 
 BPDU Guard
 
